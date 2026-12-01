@@ -135,3 +135,4 @@ LeetCode Topics End-->
 | ------- |
 | [0136-single-number](https://github.com/2006satyamgupta-bit/leetcode_problems/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
+| 52 | [Binary Tree Zigzag Level Order Traversal](./LeetCode/Medium/Binary%20Tree%20Zigzag%20Level%20Order%20Traversal) | [LeetCode](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Medium | 01 Dec 2026 | 08:26 pm |
