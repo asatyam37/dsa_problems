@@ -142,21 +142,22 @@
     "LeetCode_Implement_Trie_(Prefix_Tree)": true,
     "GeeksForGeeks_Height_of_Binary_Tree": true,
     "LeetCode_Binary_Tree_Maximum_Path_Sum": true,
-    "LeetCode_Binary_Tree_Zigzag_Level_Order_Traversal": true
+    "LeetCode_Binary_Tree_Zigzag_Level_Order_Traversal": true,
+    "LeetCode_Sort_Colors": true
   },
-  "totalSolved": 7,
+  "totalSolved": 8,
   "difficultyCounts": {
     "easy": 3,
-    "medium": 3,
+    "medium": 4,
     "hard": 1,
     "basic": 0
   },
   "todayProblems": [
-    "Binary Tree Zigzag Level Order Traversal"
+    "Sort Colors"
   ],
   "currentStreak": 1,
   "todayCount": 1,
-  "lastSyncDate": "2026-12-01",
+  "lastSyncDate": "2026-12-08",
   "maxStreak": 2,
   "activityHistory": {
     "2026-11-17": 1,
@@ -165,6 +166,7 @@
     "2026-11-23": 1,
     "2026-11-24": 1,
     "2026-11-28": 1,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-08": 1
   }
 }
