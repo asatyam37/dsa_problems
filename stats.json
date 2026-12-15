@@ -145,20 +145,22 @@
     "LeetCode_Binary_Tree_Zigzag_Level_Order_Traversal": true,
     "LeetCode_Sort_Colors": true,
     "GeeksForGeeks_Sort_0s,_1s_and_2s": true,
-    "LeetCode_Rearrange_Array_Elements_by_Sign": true
+    "LeetCode_Rearrange_Array_Elements_by_Sign": true,
+    "LeetCode_Next_Permutation": true
   },
-  "totalSolved": 10,
+  "totalSolved": 11,
   "difficultyCounts": {
     "easy": 3,
-    "medium": 6,
+    "medium": 7,
     "hard": 1,
     "basic": 0
   },
   "todayProblems": [
-    "Rearrange Array Elements by Sign"
+    "Rearrange Array Elements by Sign",
+    "Next Permutation"
   ],
   "currentStreak": 1,
-  "todayCount": 1,
+  "todayCount": 2,
   "lastSyncDate": "2026-12-15",
   "maxStreak": 2,
   "activityHistory": {
@@ -171,6 +173,6 @@
     "2026-12-01": 1,
     "2026-12-08": 1,
     "2026-12-10": 1,
-    "2026-12-15": 1
+    "2026-12-15": 2
   }
 }
