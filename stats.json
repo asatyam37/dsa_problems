@@ -146,22 +146,22 @@
     "LeetCode_Sort_Colors": true,
     "GeeksForGeeks_Sort_0s,_1s_and_2s": true,
     "LeetCode_Rearrange_Array_Elements_by_Sign": true,
-    "LeetCode_Next_Permutation": true
+    "LeetCode_Next_Permutation": true,
+    "LeetCode_Replace_Elements_with_Greatest_Element_on_Right_Side": true
   },
-  "totalSolved": 11,
+  "totalSolved": 12,
   "difficultyCounts": {
-    "easy": 3,
+    "easy": 4,
     "medium": 7,
     "hard": 1,
     "basic": 0
   },
   "todayProblems": [
-    "Rearrange Array Elements by Sign",
-    "Next Permutation"
+    "Replace Elements with Greatest Element on Right Side"
   ],
   "currentStreak": 1,
-  "todayCount": 2,
-  "lastSyncDate": "2026-12-15",
+  "todayCount": 1,
+  "lastSyncDate": "2026-12-19",
   "maxStreak": 2,
   "activityHistory": {
     "2026-11-17": 1,
@@ -173,6 +173,7 @@
     "2026-12-01": 1,
     "2026-12-08": 1,
     "2026-12-10": 1,
-    "2026-12-15": 2
+    "2026-12-15": 2,
+    "2026-12-19": 1
   }
 }
