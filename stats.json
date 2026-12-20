@@ -147,21 +147,22 @@
     "GeeksForGeeks_Sort_0s,_1s_and_2s": true,
     "LeetCode_Rearrange_Array_Elements_by_Sign": true,
     "LeetCode_Next_Permutation": true,
-    "LeetCode_Replace_Elements_with_Greatest_Element_on_Right_Side": true
+    "LeetCode_Replace_Elements_with_Greatest_Element_on_Right_Side": true,
+    "LeetCode_Sum_of_Subarray_Ranges": true
   },
-  "totalSolved": 12,
+  "totalSolved": 13,
   "difficultyCounts": {
     "easy": 4,
-    "medium": 7,
+    "medium": 8,
     "hard": 1,
     "basic": 0
   },
   "todayProblems": [
-    "Replace Elements with Greatest Element on Right Side"
+    "Sum of Subarray Ranges"
   ],
-  "currentStreak": 1,
+  "currentStreak": 2,
   "todayCount": 1,
-  "lastSyncDate": "2026-12-19",
+  "lastSyncDate": "2026-12-20",
   "maxStreak": 2,
   "activityHistory": {
     "2026-11-17": 1,
@@ -174,6 +175,7 @@
     "2026-12-08": 1,
     "2026-12-10": 1,
     "2026-12-15": 2,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
   }
 }

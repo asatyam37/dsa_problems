@@ -141,3 +141,4 @@ LeetCode Topics End-->
 | 55 | [Rearrange Array Elements by Sign](./LeetCode/Medium/Rearrange%20Array%20Elements%20by%20Sign) | [LeetCode](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | Medium | 15 Dec 2026 | 07:57 pm |
 | 56 | [Next Permutation](./LeetCode/Medium/Next%20Permutation) | [LeetCode](https://leetcode.com/problems/next-permutation/) | Medium | 15 Dec 2026 | 08:22 pm |
 | 57 | [Replace Elements with Greatest Element on Right Side](./LeetCode/Easy/Replace%20Elements%20with%20Greatest%20Element%20on%20Right%20Side) | [LeetCode](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | Easy | 19 Dec 2026 | 07:36 pm |
+| 58 | [Sum of Subarray Ranges](./LeetCode/Medium/Sum%20of%20Subarray%20Ranges) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | 20 Dec 2026 | 10:47 am |
